@@ -1,26 +1,26 @@
 class Orchestria < Formula
   desc "Audiophile Studio System EQ, Mastering Suite & Lossless Music Harvester"
   homepage "https://github.com/abdullah-binmadhi/Orchestria"
-  version "1.3.5"
+  version "1.3.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-macos-arm64.tar.gz"
-      sha256 "a14bb1508be28570b1d43999a99f3243b125a7ad0cd3c8eb8b8148cdfacf0e68"
+      sha256 "0161c6c228d0930b0917792261f781a1facefb0011a19584e631b6a3cfcb0469"
     else
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-macos-x86_64.tar.gz"
-      sha256 "33aeea8d52ba069fda802765c2eaf1df0b7737d411dcbb9d58f224b479ee3e56"
+      sha256 "41df460feeaf381502d6c497eb321308418fbefd4d4dc6e454d66a18ee2fb02f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-linux-arm64.tar.gz"
-      sha256 "f7b884d2a5f5ef6df5412b4f37611b453edc8daa9d0584ba8e73798b2a3bd49c"
+      sha256 "0e020227ae7fc55265915adabe588765c0aa06077150a322d71b193a4cdd4c2c"
     else
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-linux-x86_64.tar.gz"
-      sha256 "2ccbf410391a3f078117a50e6ba650985d4d40b643bf452c4343cf3bcde22e2e"
+      sha256 "2ec8a85231201ae5ee99d5fb4ab266305a4b7eedff7744fa178e900441677462"
     end
   end
 
