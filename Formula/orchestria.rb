@@ -1,26 +1,26 @@
 class Orchestria < Formula
   desc "Tune your headphones across apps. Play and organize your music from the terminal."
   homepage "https://github.com/abdullah-binmadhi/Orchestria"
-  version "1.5.7"
+  version "1.5.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-macos-arm64.tar.gz"
-      sha256 "1cea88ae5a562d32ca7d4d7d5f885feb0b6294e99012b201233cf90c1c68ed7d"
+      sha256 "e987f79c6b1cc82ae1e0a5c92b2ce17019dec4ccd26b16b834d491e8b9da1a3b"
     else
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-macos-x86_64.tar.gz"
-      sha256 "565f94e044bac0d110b319df03107f352c503715d5875a9f6b052471b9e1ce12"
+      sha256 "86ff220e567d16d846ad9a5f6301f95ae3f3e58d4ff0a90b26b81fd53c66ee75"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-linux-arm64.tar.gz"
-      sha256 "e9fe0ab100c26060f1cb82a14dd3fce4588d7efcf7831bcaba1c8f3219244496"
+      sha256 "33b22be23e9bec35ae824290a2a11e4faf608c77ef1e8d595264b14afada9598"
     else
       url "https://github.com/abdullah-binmadhi/Orchestria/releases/download/v#{version}/orchestria-linux-x86_64.tar.gz"
-      sha256 "75f1e94c941590a8c04b5e2679d7e76f6735f26a5d80203342fe54cd1d133012"
+      sha256 "bec5fd97e420685bfe93eb0f71bd2a079211ea4b92198d202349f3b76a04252b"
     end
   end
 
